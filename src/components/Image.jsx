@@ -8,8 +8,8 @@ function Image() {
         <div>
             {isVisible && (
                 <a href="https://khm.gov.ua/" target="_blank" rel="noreferrer">
-                    <img 
-                        src="/Hmelnytsky.jpg" 
+                  <img 
+                        src={process.env.PUBLIC_URL + '/Hmelnytsky.jpg'} 
                         alt="Хмельницький" 
                         width={imgWidth} 
                     />
