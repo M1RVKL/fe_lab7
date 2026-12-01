@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fe_lab7/static/css/main.7bc2fe04.css",
+    "main.js": "/fe_lab7/static/js/main.be784166.js",
+    "static/js/453.36f11e5f.chunk.js": "/fe_lab7/static/js/453.36f11e5f.chunk.js",
+    "index.html": "/fe_lab7/index.html",
+    "main.7bc2fe04.css.map": "/fe_lab7/static/css/main.7bc2fe04.css.map",
+    "main.be784166.js.map": "/fe_lab7/static/js/main.be784166.js.map",
+    "453.36f11e5f.chunk.js.map": "/fe_lab7/static/js/453.36f11e5f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7bc2fe04.css",
+    "static/js/main.be784166.js"
+  ]
+}
